@@ -1,0 +1,153 @@
+/* AppShell.css - Soigné Design System & Capsule Sidebar Layout */
+
+:root {
+  --gh-bg: #FFFFFF;
+  --gh-surface: #FFFFFF;
+  --gh-border: #D0D7DE;
+  --gh-purple: #1F2328;
+  --gh-purple-hover: #0F172A;
+  --gh-purple-light: #F6F8FA;
+  --gh-text-main: #1F2328;
+  --gh-text-muted: #656D76;
+  --gh-text-subtle: #8C959F;
+  --gh-radius-card: 12px;
+  --gh-radius-input: 6px;
+  --gh-radius-pill: 9999px;
+  --gh-shadow: 0 1px 3px rgba(31, 35, 40, 0.08);
+}
+
+.app-shell-layout {
+  min-height: 100%;
+  width: 100%;
+  background-color: var(--gh-bg);
+  color: var(--gh-text-main);
+  display: flex;
+  position: relative;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Offset Content Area for Left Dock */
+.app-main-viewport {
+  flex: 1 1 auto;
+  margin-left: 96px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  background-color: var(--gh-bg);
+  color: var(--gh-text-main);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Container Layout System - Liquid Responsive from Mobile to 32-inch Monitors */
+.app-shell-content {
+  flex: 1 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 28px 36px 64px;
+  position: relative;
+  z-index: 1;
+}
+
+.layout-container-app {
+  width: 100%;
+  max-width: min(1640px, 95vw);
+  margin: 0 auto;
+}
+
+.layout-container-form {
+  width: 100%;
+  max-width: min(840px, 95vw);
+  margin: 0 auto;
+}
+
+/* Mobile Devices & Small Tablets (< 768px) */
+@media (max-width: 768px) {
+  .app-main-viewport {
+    margin-left: 0;
+    padding-bottom: 84px; /* clearance for floating mobile capsule bottom dock */
+  }
+
+  .app-shell-content {
+    padding: 16px 14px 48px;
+  }
+}
+
+/* 32-inch & Ultrawide Monitors (>= 2560px 2K/4K/Ultrawide) */
+@media (min-width: 2560px) {
+  .layout-container-app {
+    max-width: 1720px;
+  }
+  .app-shell-content {
+    padding: 36px 48px 80px;
+  }
+}
+
+/* Pinned Footer */
+.app-shell-footer {
+  margin-top: auto;
+  border-top: 1px solid var(--gh-border);
+  background: var(--gh-surface, #FFFFFF);
+  padding: 20px 32px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--gh-text-muted);
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-link {
+  color: var(--gh-text-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.footer-link:hover {
+  color: var(--gh-purple-hover);
+  text-decoration: underline;
+}
+
+.footer-link:focus-visible {
+  outline: 2px solid var(--gh-purple);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.footer-dot {
+  color: #CBD5E1;
+}
+
+.footer-copy {
+  color: var(--gh-text-subtle);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .app-main-viewport {
+    margin-left: 0;
+    padding-bottom: 70px;
+  }
+
+  .app-shell-content {
+    padding: 24px 16px 48px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

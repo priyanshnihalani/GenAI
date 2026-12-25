@@ -1,0 +1,25 @@
+{
+  "name": "soigne-promo-video",
+  "version": "1.0.0",
+  "description": "Cinematic product launch video for Soigné built with Remotion",
+  "scripts": {
+    "start": "remotion preview src/index.ts",
+    "render": "remotion render src/index.ts SoigneExactWebsitePromo out/soigne-website-promo.mp4 --concurrency=2",
+    "build": "npm run render"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "lottie-web": "^5.13.0",
+    "lucide-react": "^1.56.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.18.7",
+    "remotion": "^4.0.245"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.245",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.6.3"
+  }
+}
