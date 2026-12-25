@@ -1,3 +1,4 @@
 **/node_modules/
 
 **/.env
+supervision-agent/supervision-agent-backend/src/tokens.json
