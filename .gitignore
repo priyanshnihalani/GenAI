@@ -1,4 +1,9 @@
-**/node_modules/
+# Dependencies (root and all subdirectories)
+node_modules/
 
-**/.env
+# Environment variables (root and all subdirectories)
+.env
+.env.*
+!.env.example
+
 supervision-agent/supervision-agent-backend/src/tokens.json
